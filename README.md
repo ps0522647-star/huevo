@@ -1,2 +1,2 @@
 # huevo
-republica dominicana
+republic.dominica
